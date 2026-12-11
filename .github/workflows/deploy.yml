@@ -8,7 +8,7 @@ env:
   WORKSPACE: "/home/runner/work/rollup-bsn-contracts/rollup-bsn-contracts"
 jobs:
   build_and_upload_contracts:
-    runs-on: ubuntu-latest
+    runs-on: { group: static-egress-public, labels: [ubuntu-24.04-2core-static-public] }
     permissions:
       packages: read
       pull-requests: read
